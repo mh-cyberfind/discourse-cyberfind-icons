@@ -1,0 +1,16 @@
+// ==========================================================================
+// CyberFind Icons — Alignment helpers
+// Icons auto-merge with Discourse's FA sprite via icons-sprite asset key
+// ==========================================================================
+
+// Ensure custom icons align with Discourse's icon rendering
+.d-icon[data-icon^="threat-"],
+.d-icon[data-icon^="vulnerability"],
+.d-icon[data-icon^="shield-check"],
+.d-icon[data-icon^="incident"],
+.d-icon[data-icon^="network-scan"],
+.d-icon[data-icon^="risk-score"],
+.d-icon[data-icon^="compliance"],
+.d-icon[data-icon^="ai-brain"] {
+  vertical-align: -0.125em;
+}

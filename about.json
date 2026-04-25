@@ -1,0 +1,9 @@
+{
+  "name": "CyberFind Icons",
+  "about_url": "https://cyberfind.io",
+  "license_url": "https://github.com/mhmayet/discourse-cyberfind-icons/blob/main/LICENSE",
+  "component": true,
+  "assets": {
+    "icons-sprite": "assets/cyberfind-icons.svg"
+  }
+}
